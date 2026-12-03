@@ -54,6 +54,16 @@ export default async function ArticlePage({ params }) {
         </aside>
       )}
 
+      {article.bundleLink && (
+        <aside className="product-note">
+          <p>
+            <strong>From NativeLayer:</strong> The Unseen Library — Complete Library (9 Books, $129) —
+            nine volumes on esoteric traditions, 568 pages, in one collection:{' '}
+            <a href="https://rocdaddy.gumroad.com/l/cbowe">The Unseen Library on Gumroad</a>.
+          </p>
+        </aside>
+      )}
+
       <h2>Frequently asked questions</h2>
       {article.faq.map((f, i) => (
         <section key={i}>
