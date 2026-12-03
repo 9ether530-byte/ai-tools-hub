@@ -7,7 +7,7 @@ export default function ArticlesPage() {
   return (
     <>
       <h1>All articles</h1>
-      <p>Twelve practical guides for small business owners using AI — no hype, no income promises.</p>
+      <p>Fifteen practical guides for small business owners using AI — no hype, no income promises.</p>
       <ul className="article-list">
         {ARTICLES.map((a) => (
           <li key={a.slug}>
